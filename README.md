@@ -1,6 +1,5 @@
-﻿# JOHISA API — EV02
+# JOHISA API — EV02
 Backend Spring Boot (Auth, Products, Categories) + PostgreSQL + JWT + Swagger.
-
 ## Ejecutar
 mvn -DskipTests spring-boot:run
 # o
